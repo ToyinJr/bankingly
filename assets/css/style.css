@@ -655,7 +655,9 @@ nav {
   .section10 {
     .container {
       flex-direction: column;
-
+      p{
+        text-align: center;
+      }
       img {
         width: 100%;
       }
