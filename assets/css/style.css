@@ -460,12 +460,12 @@ nav {
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  gap: 5rem;
+  justify-content: space-between;
+  gap: 2.5rem;
   text-align: center;
   background-color: var(--pinkish);
-  padding: 1rem;
-  border-radius: 0.5rem;
+  padding: 1rem 3rem;
+  border-radius: 1.25rem;
 }
 
 .cardItem1 {
@@ -481,6 +481,7 @@ nav {
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
+
   .name {
     font-size: 18px;
     line-height: 21.6px;
